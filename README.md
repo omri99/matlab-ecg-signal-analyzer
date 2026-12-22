@@ -63,12 +63,13 @@ This constraint reduces duplicate detections; it does not remove noise from the 
 
 - [ECG_Project.mlapp](app/ECG_Project.mlapp) — original editable MATLAB App Designer project (created using MATLAB R2025b).
 - [ECG_Project.m](ECG_Project.m) — readable MATLAB AppBase source with concise English comments.
+- [ECGsig.mat](data/ECGsig.mat) — example ECG signal supplied with the project (2,581 samples).
 
 ### Run the original App Designer project
 
 1. Download the repository or the original `.mlapp` file.
 2. Open `app/ECG_Project.mlapp` in MATLAB App Designer and click **Run**.
-3. Click **Load Data** and select a compatible ECG MAT-file.
+3. Click **Load Data** and select `data/ECGsig.mat` (or another compatible ECG MAT-file).
 4. Click **Find Peaks**, adjust the threshold if necessary, and click **Calculate Tachogram**.
 
 ### Run the standalone source
@@ -79,7 +80,7 @@ Alternatively, open the repository root in MATLAB and run:
 app = ECG_Project;
 ```
 
-Select a MAT-file whose first variable is a numeric ECG vector sampled at 128 Hz. Input amplitude is assumed to be in mV. The original dataset is not distributed with this repository.
+Select a MAT-file whose first variable is a numeric ECG vector sampled at 128 Hz. Input amplitude is assumed to be in mV. The included example file contains a single numeric vector named `ECGsig`. The example data and screenshots are provided for educational demonstration; they are not clinical validation.
 
 ## Skills demonstrated
 
