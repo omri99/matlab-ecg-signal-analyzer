@@ -59,11 +59,21 @@ Small fluctuations near a peak can cause a local-maximum detector to count the s
 
 This constraint reduces duplicate detections; it does not remove noise from the raw ECG or guarantee detection of every true R-peak.
 
-## Source code and usage
+## Original application and source code
 
-- [ECG_Project.m](ECG_Project.m) — MATLAB AppBase class containing the interface, event callbacks, peak-detection logic and interval calculations.
+- [ECG_Project.mlapp](app/ECG_Project.mlapp) — original editable MATLAB App Designer project (created using MATLAB R2025b).
+- [ECG_Project.m](ECG_Project.m) — readable MATLAB AppBase source with concise English comments.
 
-To launch the application, open the repository folder in MATLAB and run:
+### Run the original App Designer project
+
+1. Download the repository or the original `.mlapp` file.
+2. Open `app/ECG_Project.mlapp` in MATLAB App Designer and click **Run**.
+3. Click **Load Data** and select a compatible ECG MAT-file.
+4. Click **Find Peaks**, adjust the threshold if necessary, and click **Calculate Tachogram**.
+
+### Run the standalone source
+
+Alternatively, open the repository root in MATLAB and run:
 
 ```matlab
 app = ECG_Project;
@@ -82,6 +92,6 @@ Select a MAT-file whose first variable is a numeric ECG vector sampled at 128 Hz
 
 ## Limitations
 
-This is an educational prototype, not a diagnostic or medical-monitoring device. Fixed sampling frequency, threshold-based detection and minimum-distance logic may produce missed or false detections. The screenshots document an example run; no clinical accuracy or validation is claimed. The source is provided as a MATLAB class file rather than the original App Designer .mlapp file.
+This is an educational prototype, not a diagnostic or medical-monitoring device. Fixed sampling frequency, threshold-based detection and minimum-distance logic may produce missed or false detections. The screenshots document an example run; no clinical accuracy or validation is claimed. Both the original App Designer project and a readable MATLAB class file are provided. The original project is preserved unchanged.
 
 **Author:** Omri Ohana — B.Sc. Electrical and Electronics Engineering student.
